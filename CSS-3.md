@@ -1,5 +1,3 @@
-# CSS
-
 CSS (Cascading Style Sheets o Hojas de Estilo en Cascada) es el lenguaje utilizado para describir la presentación de documentos escritos en HTML o XML. Se encarga de definir el aspecto visual de las páginas web, como el diseño, los colores, las fuentes y la disposición de los elementos.
 
 CSS permite separar el contenido (HTML) de la presentación (estilos), lo que favorece el mantenimiento y la reutilización del código. Entre los conceptos clave y elementos fundamentales se encuentran:
