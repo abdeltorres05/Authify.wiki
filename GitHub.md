@@ -1,5 +1,3 @@
-# GitHub
-
 GitHub es una plataforma de desarrollo colaborativo basada en Git, que permite alojar repositorios de código, gestionar proyectos y facilitar la colaboración entre desarrolladores. Es ampliamente utilizada tanto para proyectos personales como para iniciativas empresariales, integrando herramientas que agilizan el flujo de trabajo y la gestión de incidencias.
 
 Entre las funcionalidades y características principales de GitHub se encuentran:
