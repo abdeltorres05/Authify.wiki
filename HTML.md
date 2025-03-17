@@ -1,6 +1,3 @@
-
-# HTML
-
 HTML (Lenguaje de Marcas de Hipertexto, del inglés HyperText Markup Language) es el componente más básico de la Web. Define el significado y la estructura del contenido web.
 
 HTML utiliza "marcas" para etiquetar texto, imágenes y otro contenido para mostrarlo en un navegador web. Las marcas HTML incluyen "elementos" especiales como:
