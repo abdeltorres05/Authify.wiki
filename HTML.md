@@ -1,4 +1,4 @@
-```markdown
+
 # HTML
 
 HTML (Lenguaje de Marcas de Hipertexto, del inglés HyperText Markup Language) es el componente más básico de la Web. Define el significado y la estructura del contenido web.
@@ -31,4 +31,3 @@ HTML utiliza "marcas" para etiquetar texto, imágenes y otro contenido para most
 - `<li>`: Declara cada uno de los elementos de una lista.
 
 Un elemento HTML se distingue de otro texto en un documento mediante "etiquetas", que consiste en el nombre del elemento rodeado por "<" y ">". El nombre de un elemento dentro de una etiqueta no distingue entre mayúsculas y minúsculas. Es decir, se puede escribir en mayúsculas, minúsculas o una mezcla. Por ejemplo, la etiqueta `<title>` se puede escribir como `<Title>`, `<TITLE>` o de cualquier otra forma.
-```
